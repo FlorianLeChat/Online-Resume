@@ -3,12 +3,14 @@
     import "flag-icons/css/flag-icons.min.css";
     import { onMount } from "svelte";
     import { asset } from "$app/paths";
-    import { PUBLIC_VERSION,
+    import {
+        PUBLIC_VERSION,
         PUBLIC_ANALYTICS_ENABLED,
         PUBLIC_ANALYTICS_ENDPOINT,
         PUBLIC_ANALYTICS_PROJECT_ID,
         PUBLIC_ANALYTICS_RESPECT_DNT,
-        PUBLIC_ANALYTICS_ENVIRONMENT } from "$app/env/public";
+        PUBLIC_ANALYTICS_ENVIRONMENT
+    } from "$app/env/public";
 
     let { children } = $props();
     let canTrack = $state( false );
