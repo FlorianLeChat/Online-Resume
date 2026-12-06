@@ -58,7 +58,7 @@
         "prepare": "husky && svelte-kit sync || echo ''",
         "commitlint": "commitlint --edit",
         "lint-staged": "lint-staged",
-        "check-spell": "cspell src/data/*.json --show-context --show-suggestions"
+        "check-spell": "cspell src/lib/data/*.json --show-context --show-suggestions"
     },
     "browserslist": [
         "defaults"
