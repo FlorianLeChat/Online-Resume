@@ -1,7 +1,8 @@
 {
     "name": "Online Resume",
+    "scope": "./",
     "display": "standalone",
-    "start_url": "/",
+    "start_url": "./",
     "short_name": "Online Resume",
     "description": "👨‍💼 My dynamic, customizable online resume suitable for all supports.",
     "theme_color": "#f0f0f0",
